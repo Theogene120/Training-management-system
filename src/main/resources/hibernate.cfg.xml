@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- Database Connection Settings -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/tms_db?useSSL=false&amp;serverTimezone=UTC&amp;allowPublicKeyRetrieval=true</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">Smart.theo12!</property>
+
+        <!-- Connection Pool -->
+        <property name="hibernate.connection.pool_size">10</property>
+
+        <!-- SQL Dialect -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+
+        <!-- Show SQL in console -->
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+        <!-- Auto update schema -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- Encoding -->
+        <property name="hibernate.connection.CharSet">utf8</property>
+        <property name="hibernate.connection.characterEncoding">utf8</property>
+        <property name="hibernate.connection.useUnicode">true</property>
+
+        <!-- Model Classes -->
+        <mapping class="com.tms.model.User"/>
+        <mapping class="com.tms.model.Trainee"/>
+        <mapping class="com.tms.model.Instructor"/>
+        <mapping class="com.tms.model.Course"/>
+        <mapping class="com.tms.model.CourseUnit"/>
+        <mapping class="com.tms.model.Material"/>
+        <mapping class="com.tms.model.Enrollment"/>
+        <mapping class="com.tms.model.Payment"/>
+        <mapping class="com.tms.model.Assignment"/>
+        <mapping class="com.tms.model.AssignmentSubmission"/>
+        <mapping class="com.tms.model.QuestionBank"/>
+        <mapping class="com.tms.model.AnswerOption"/>
+        <mapping class="com.tms.model.Quiz"/>
+        <mapping class="com.tms.model.QuizSubmission"/>
+        <mapping class="com.tms.model.Exam"/>
+        <mapping class="com.tms.model.ExamSubmission"/>
+        <mapping class="com.tms.model.ForumPost"/>
+        <mapping class="com.tms.model.SuspensionRequest"/>
+        <mapping class="com.tms.model.Certificate"/>
+
+    </session-factory>
+</hibernate-configuration>
